@@ -6,19 +6,27 @@
       </div>
       <h1 class="display-4 text-white m-0 fw-bolder">Encurtei</h1>
     </div>
-    <p class="text-secondary m-0">Encurte suas URLs de forma simples e rápida.</p>
+    <p class="text-secondary m-0">{{ t('header.tagline') }}</p>
   </header>
 </template>
 
+<script setup lang="ts">
+import { useI18n } from 'vue-i18n'
+
+defineOptions({ name: 'AppHeader' })
+
+const { t } = useI18n()
+</script>
+
 <style scoped>
 .text-secondary {
-  color: #9ca3af;
+  color: var(--c-text-secondary);
 }
 
 .logo {
   width: 40px;
   height: 40px;
-  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  background: linear-gradient(135deg, var(--c-logo-from) 0%, var(--c-logo-to) 100%);
   box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
 }
 </style>
