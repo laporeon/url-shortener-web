@@ -1,7 +1,7 @@
 <h1 align="center"> URL Shortener Web
 
 ![vue](https://img.shields.io/static/v1?label=vue&message=3.5.47&color=2d3748&logo=vuedotjs&style=flat-square)
-![typescript](https://img.shields.io/static/v1?label=typescript&message=7.0.2&color=2d3748&logo=typescript&style=flat-square)
+![typescript](https://img.shields.io/static/v1?label=typescript&message=6.0.3&color=2d3748&logo=typescript&style=flat-square)
 ![vite](https://img.shields.io/static/v1?label=vite&message=8.4.2&color=2d3748&logo=vite&style=flat-square)
 ![bootstrap](https://img.shields.io/static/v1?label=bootstrap&message=5.3.9&color=2d3748&logo=bootstrap&style=flat-square)
 ![vue-i18n](https://img.shields.io/static/v1?label=vue-i18n&message=11.4.29&color=2d3748&logo=i18next&style=flat-square)
