@@ -2,7 +2,12 @@ import axios from 'axios'
 
 interface ShortUrlPayload {
   originalUrl: string
-  expirationDate: string
+  expirationDate?: string
+}
+
+export interface ShortenUrlResponse {
+  shortUrl: string
+  expiresAt: string
 }
 
 const api = axios.create({
@@ -16,6 +21,9 @@ const api = axios.create({
 
 export default {
   generateShortUrl({ originalUrl, expirationDate }: ShortUrlPayload) {
-    return api.post('/shorten-url', { originalUrl, expirationDate })
+    return api.post<ShortenUrlResponse>('/shorten', {
+      originalUrl,
+      expirationDate: expirationDate || undefined
+    })
   }
 }

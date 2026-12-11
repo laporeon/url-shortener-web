@@ -1,3 +1,22 @@
+:root {
+  --c-page: #0b1120;
+  --c-card: #111827;
+  --c-surface: #1f2937;
+  --c-border: #374151;
+  --c-border-subtle: #27272a;
+  --c-text: #d1d5db;
+  --c-text-secondary: #9ca3af;
+  --c-text-faint: #6b7280;
+  --c-primary: #2563eb;
+  --c-primary-light: #60a5fa;
+  --c-danger: #dc2626;
+  --c-logo-from: #3b82f6;
+  --c-logo-to: #1e40af;
+  --c-scroll-track: #1e293b;
+  --c-scroll-thumb: #475569;
+  --c-scroll-thumb-hover: #64748b;
+}
+
 *,
 *::before,
 *::after {
@@ -7,7 +26,7 @@
 }
 
 body {
-  background: #0b1120;
+  background: var(--c-page);
 }
 
 ::-webkit-scrollbar {
@@ -15,14 +34,14 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #1e293b;
+  background: var(--c-scroll-track);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #475569;
+  background: var(--c-scroll-thumb);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #64748b;
+  background: var(--c-scroll-thumb-hover);
 }
